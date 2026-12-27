@@ -4,7 +4,7 @@
 
 ## Демо
 
-ССЫЛКА_ПОЯВИТСЯ_ПОСЛЕ_ПУБЛИКАЦИИ
+https://psevdoplay-design.github.io/FutureLab/
 
 ## Описание
 
