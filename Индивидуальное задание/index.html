@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FutureLab — Микроскоп</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module"
+        src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+</head>
+<body>
+
+    <div class="banner">
+        <h1>FutureLab</h1>
+    </div>
+
+    <div class="row">
+        <div class="info">
+            <h2>Микроскоп</h2>
+            <p>Габариты: 18 × 25 × 38 см</p>
+            <ul>
+                <li>Основание: 18 × 24 × 5 см.</li>
+                <li>Штатив: 5 × 7 × 27 см.</li>
+                <li>Окуляр: диаметр 3 см, длина 8 см.</li>
+                <li>Револьверная головка: диаметр 6 см.</li>
+                <li>Объективы: диаметр 2 см, длина 4–6 см.</li>
+                <li>Предметный столик: 13 × 12 × 1,5 см.</li>
+                <li>Регуляторы фокусировки: диаметр 4 см.</li>
+            </ul>
+
+        </div>
+
+        <div class="model-box">
+            <model-viewer
+                id="model"
+                class="model-square"
+                src="object.glb"
+                alt="3D-модель микроскопа"
+                camera-controls
+                auto-rotate
+                camera-orbit="0deg 75deg 2.5m">
+
+                <div class="progress-bar" slot="progress-bar">
+                    <div class="update-bar" id="progressBar"></div>
+                </div>
+
+                <button class="hotspot" slot="hotspot-1"
+                    data-position="0 0.25 0.05"
+                    data-normal="0 0 1"
+                    data-label="Окуляр"></button>
+
+                <button class="hotspot" slot="hotspot-2"
+                    data-position="0 0.15 0.06"
+                    data-normal="0 0 1"
+                    data-label="Объективы"></button>
+
+                <button class="hotspot" slot="hotspot-3"
+                    data-position="0 0.08 0.04"
+                    data-normal="0 1 0"
+                    data-label="Предметный столик"></button>
+
+            </model-viewer>
+
+            <div class="buttons">
+                <button id="rotateBtn">Автоповорот</button>
+                <button id="frontBtn">Спереди</button>
+                <button id="sideBtn">Сбоку</button>
+                <button id="topBtn">Сверху</button>
+                <button id="resetBtn">Сброс</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
